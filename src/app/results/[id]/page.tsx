@@ -525,6 +525,15 @@ export default function ResultsPage({ params }: { params: Promise<{ id: string }
                 <Share2 className="w-4 h-4 sm:mr-2" />
                 <span className="hidden sm:inline">Share</span>
               </Button>
+              <Link href={`/results/${resolvedParams.id}/resume`}>
+                <Button
+                  variant="ghost"
+                  className="text-white/80 hover:text-white hover:bg-white/10 border border-white/10 rounded-full px-2.5 sm:px-6 h-8 sm:h-10"
+                >
+                  <FileText className="w-4 h-4 sm:mr-2" />
+                  <span className="hidden sm:inline">Resume</span>
+                </Button>
+              </Link>
               <Button
                 className="font-bold rounded-full px-3 sm:px-6 h-8 sm:h-10 shadow-lg transition-all hover:-translate-y-0.5 text-[10px] sm:text-sm"
                 style={{ backgroundColor: secondaryColor, color: primaryColor, boxShadow: `0 4px 14px ${secondaryColor}40` }}
@@ -2173,6 +2182,12 @@ export default function ResultsPage({ params }: { params: Promise<{ id: string }
                 <Link href="https://thestudentblueprint.com/schedule" target="_blank">
                   <Button size="lg" className="bg-[#c9a227] hover:bg-[#b8921f] text-[#1e3a5f] font-semibold">
                     Schedule Consultation
+                  </Button>
+                </Link>
+                <Link href={`/results/${resolvedParams.id}/resume`}>
+                  <Button size="lg" variant="outline" className="bg-transparent text-white hover:bg-white/10 hover:text-white font-semibold border-2 border-white/60">
+                    <FileText className="w-4 h-4 mr-2" />
+                    Build My Resume
                   </Button>
                 </Link>
                 <Button
